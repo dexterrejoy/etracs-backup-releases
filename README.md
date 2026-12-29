@@ -4,9 +4,9 @@ ETRACS Backup schedules encrypted database backups from MySQL, MariaDB, PostgreS
 
 ## Download
 
-**[Download ETRACS Backup v2.2.2 for Windows](https://github.com/dexterrejoy/etracs-backup-releases/releases/download/v2.2.2/ETRACS-Backup-Setup-v2.2.2.exe)**
+**[Download ETRACS Backup v2.2.3 for Windows](https://github.com/dexterrejoy/etracs-backup-releases/releases/download/v2.2.3/ETRACS-Backup-Setup-v2.2.3.exe)**
 
-This installer is unsigned. [Check the published SHA-256 checksum](https://github.com/dexterrejoy/etracs-backup-releases/releases/tag/v2.2.2) before opening it.
+This installer is unsigned. [Check the published SHA-256 checksum](https://github.com/dexterrejoy/etracs-backup-releases/releases/tag/v2.2.3) before opening it.
 
 Open [Releases](https://github.com/dexterrejoy/etracs-backup-releases/releases) and choose the versioned Windows installer under **Assets**. The automatically generated source archives contain repository documentation.
 
